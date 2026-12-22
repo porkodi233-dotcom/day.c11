@@ -1,0 +1,48 @@
+Class Activity – The Three-Prompt Chain
+
+Topic: Stacks and Queues
+
+Objective
+
+To improve AI responses using questions, drafting and reviewing prompts.
+
+Step 1: Questions Prompt
+
+I need a 7-day study plan for Stacks and Queues. Before creating the plan, ask me up to three questions about anything unclear.
+
+Step 2: Draft Prompt
+
+Using my answers, create a 7-day study outline for Stacks and Queues.
+
+Step 3: Review Prompt
+
+Expand the approved outline into a table with day, topic, practice and self-check. Keep each day to 60 minutes. Divide difficult topics across different days.
+
+Step 4: Final Study Plan
+
+Day| Topic| Practice
+Day 1| Introduction to Stack| Learn LIFO
+Day 2| Stack Operations| Push and Pop
+Day 3| Stack Applications| Balanced Parentheses
+Day 4| Introduction to Queue| Learn FIFO
+Day 5| Queue Operations| Enqueue and Dequeue
+Day 6| Circular Queue| Practise operations
+Day 7| Stack vs Queue| Revision and quiz
+
+Weak or Unrealistic Item
+
+Studying all Stack and Queue operations in one day is difficult for beginners.
+
+Improved Prompt
+
+Divide difficult topics across different days. Keep each day to 60 minutes.
+
+Version Comparison
+
+Version| Change| Effect
+V1| Original prompt| Topics were not properly divided.
+V2| Added beginner-friendly topic division| Easier to understand and practise.
+
+Conclusion
+
+The three-prompt chain improves AI responses step by step through questioning, drafting and reviewing.
